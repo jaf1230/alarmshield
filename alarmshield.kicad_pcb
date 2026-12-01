@@ -7289,7 +7289,7 @@
 		(descr "Resistor, Axial_DIN0204 series, Axial, Vertical, pin pitch=1.9mm, 0.167W, length*diameter=3.6*1.6mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0204 series Axial Vertical pin pitch 1.9mm 0.167W length 3.6mm diameter 1.6mm")
 		(property "Reference" "R39"
-			(at 0.95 -1.92 0)
+			(at 0.95 -1.42 0)
 			(layer "F.SilkS")
 			(uuid "09d9223f-0ca6-43f7-b044-b536e9151aa3")
 			(effects
@@ -16355,14 +16355,6 @@
 		(uuid "02a12b67-423a-4837-bcce-e6d514471fa1")
 	)
 	(segment
-		(start 143.375 51.975)
-		(end 144.4 53)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "0d39175b-7000-4985-a609-8c952c620245")
-	)
-	(segment
 		(start 131.975431 76.02)
 		(end 131.375 75.419569)
 		(width 0.25)
@@ -16499,14 +16491,6 @@
 		(uuid "3962c379-08c0-4479-b0b9-5fca970a4ed3")
 	)
 	(segment
-		(start 135.025 51.975)
-		(end 143.375 51.975)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "44a27f1e-35e0-48ec-b4ce-a241123fb034")
-	)
-	(segment
 		(start 175.774569 75.925)
 		(end 174.925431 75.925)
 		(width 0.25)
@@ -16627,12 +16611,12 @@
 		(uuid "8ee0919f-19c0-4f8a-8139-a5f75bc55f71")
 	)
 	(segment
-		(start 134 53)
-		(end 135.025 51.975)
+		(start 143.375 51.975)
+		(end 144.4 53)
 		(width 0.25)
 		(layer "B.Cu")
 		(net "GND")
-		(uuid "941bddc2-b2e1-4617-ae07-ead6742198e4")
+		(uuid "9293ac87-b2f3-4ab6-be02-de7d3b1cd8fe")
 	)
 	(segment
 		(start 121.775 75.319569)
@@ -16641,6 +16625,14 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "99eed182-898f-4192-8b93-7c2833ed8e29")
+	)
+	(segment
+		(start 135.025 51.975)
+		(end 143.375 51.975)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "9d29d86c-08f3-4317-992b-d16c5023dbb1")
 	)
 	(segment
 		(start 178.5 73)
@@ -16681,6 +16673,14 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "b3515c28-35b4-4ec6-8768-e53fd55eb185")
+	)
+	(segment
+		(start 134 53)
+		(end 135.025 51.975)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "b4e7430c-4460-4ed9-9dbb-b1599261adc4")
 	)
 	(segment
 		(start 151.724569 76.02)
@@ -17803,6 +17803,22 @@
 		(uuid "5084bda5-2221-4171-80a5-9ac1a9d3fcd9")
 	)
 	(segment
+		(start 133.975 54.025)
+		(end 115 73)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "+3V3")
+		(uuid "57747ac8-9892-44ab-b023-a703cfcbfce0")
+	)
+	(segment
+		(start 138.005 53)
+		(end 136.98 54.025)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "+3V3")
+		(uuid "5badc01d-20f7-4dba-82d9-294b3776731c")
+	)
+	(segment
 		(start 170.075 72.075)
 		(end 174.425 72.075)
 		(width 0.25)
@@ -17929,6 +17945,14 @@
 		(layer "B.Cu")
 		(net "+3V3")
 		(uuid "ab016db5-1d68-4c65-bfe6-1bc800f1cf19")
+	)
+	(segment
+		(start 136.98 54.025)
+		(end 133.975 54.025)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "+3V3")
+		(uuid "af612a58-b441-4585-9f62-4d07cd733428")
 	)
 	(segment
 		(start 139.725 72.07)
