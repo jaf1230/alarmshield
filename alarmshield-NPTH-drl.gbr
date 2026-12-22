@@ -1,0 +1,31 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.8*%
+%TF.CreationDate,2026-12-01T16:18:16-05:00*%
+%TF.ProjectId,alarmshield,616c6172-6d73-4686-9965-6c642e6b6963,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,NonPlated,1,2,NPTH,Drill*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.8) date 2026-12-01 16:18:16*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,ComponentDrill*%
+%ADD10C,3.200000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+%TO.C,MH2*%
+X113970000Y-97460000D03*
+%TO.C,MH1*%
+X115240000Y-49200000D03*
+%TO.C,MH3*%
+X166040000Y-64440000D03*
+%TO.C,MH4*%
+X166040000Y-92380000D03*
+%TO.C,MH5*%
+X190170000Y-49200000D03*
+%TO.C,MH6*%
+X196520000Y-97460000D03*
+M02*
